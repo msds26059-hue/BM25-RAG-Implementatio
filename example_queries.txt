@@ -1,0 +1,4 @@
+What is Bayes theorem and what is a prior?
+How do Power BI slicers and drill-through differ?
+Why is data leakage a problem?
+How does hybrid retrieval combine keyword and semantic matches?

@@ -1,0 +1,121 @@
+{
+  "metrics": {
+    "n": 10,
+    "hit_at_1": 0.8,
+    "hit_at_3": 1.0,
+    "mrr_at_3": 0.9,
+    "mean_retrieval_ms": 16.6
+  },
+  "details": [
+    {
+      "question": "What does a prior mean in Bayes theorem?",
+      "gold_source": "01_probability_bayes.md",
+      "rank": 1,
+      "top_sources": [
+        "01_probability_bayes.md",
+        "01_probability_bayes.md",
+        "02_statistics_sampling.md"
+      ],
+      "ms": 15.0
+    },
+    {
+      "question": "How does sample size influence standard error?",
+      "gold_source": "02_statistics_sampling.md",
+      "rank": 1,
+      "top_sources": [
+        "02_statistics_sampling.md",
+        "02_statistics_sampling.md",
+        "01_probability_bayes.md"
+      ],
+      "ms": 16.2
+    },
+    {
+      "question": "Explain the differences between SQL INNER JOIN and LEFT JOIN",
+      "gold_source": "03_sql_relational_model.md",
+      "rank": 1,
+      "top_sources": [
+        "03_sql_relational_model.md",
+        "09_dashboard_storytelling.md",
+        "01_probability_bayes.md"
+      ],
+      "ms": 17.1
+    },
+    {
+      "question": "How does ETL clean duplicate rows and missing values?",
+      "gold_source": "04_data_cleaning_etl.md",
+      "rank": 1,
+      "top_sources": [
+        "04_data_cleaning_etl.md",
+        "03_sql_relational_model.md",
+        "03_sql_relational_model.md"
+      ],
+      "ms": 17.5
+    },
+    {
+      "question": "How do slicers dynamically change Power BI KPIs?",
+      "gold_source": "05_power_bi_kpis.md",
+      "rank": 1,
+      "top_sources": [
+        "05_power_bi_kpis.md",
+        "09_dashboard_storytelling.md",
+        "01_probability_bayes.md"
+      ],
+      "ms": 15.5
+    },
+    {
+      "question": "Why does RAG split source documents into chunks?",
+      "gold_source": "06_rag_fundamentals.md",
+      "rank": 1,
+      "top_sources": [
+        "06_rag_fundamentals.md",
+        "06_rag_fundamentals.md",
+        "04_data_cleaning_etl.md"
+      ],
+      "ms": 17.2
+    },
+    {
+      "question": "When is dense retrieval better than BM25 keyword search?",
+      "gold_source": "07_bm25_vs_dense_retrieval.md",
+      "rank": 1,
+      "top_sources": [
+        "07_bm25_vs_dense_retrieval.md",
+        "06_rag_fundamentals.md",
+        "07_bm25_vs_dense_retrieval.md"
+      ],
+      "ms": 16.3
+    },
+    {
+      "question": "How do precision recall and F1 measure classification performance?",
+      "gold_source": "08_machine_learning_metrics.md",
+      "rank": 1,
+      "top_sources": [
+        "08_machine_learning_metrics.md",
+        "09_dashboard_storytelling.md",
+        "01_probability_bayes.md"
+      ],
+      "ms": 18.1
+    },
+    {
+      "question": "What is the difference between drill down and drill through in a sales dashboard?",
+      "gold_source": "09_dashboard_storytelling.md",
+      "rank": 2,
+      "top_sources": [
+        "05_power_bi_kpis.md",
+        "09_dashboard_storytelling.md",
+        "05_power_bi_kpis.md"
+      ],
+      "ms": 15.5
+    },
+    {
+      "question": "Which chart is appropriate for time trends and category comparisons?",
+      "gold_source": "09_dashboard_storytelling.md",
+      "rank": 2,
+      "top_sources": [
+        "05_power_bi_kpis.md",
+        "09_dashboard_storytelling.md",
+        "05_power_bi_kpis.md"
+      ],
+      "ms": 17.4
+    }
+  ]
+}
